@@ -1,27 +1,50 @@
-import { BrowserRouter, Route, Routes } from "react-router-dom";
-import "primereact/resources/themes/lara-light-indigo/theme.css";
-import "primereact/resources/primereact.min.css";
-import "primeicons/primeicons.css";
-import "primeflex/primeflex.css";
-import "./App.css";
+// Landing de una sola página · rediseño 2026 (maqueta 2 aprobada).
+// La versión anterior (React Router + PrimeReact) sigue en la rama main y en src/pages/.
+import "./styles/landing.css";
 
-import Home from "./pages/Home";
-import About from "./pages/About";
-import Planes from "./pages/Planes";
-import Contacto from "./pages/Contacto";
+import Nav from "./components/landing/Nav";
+import Hero from "./components/landing/Hero";
+import Marquee from "./components/landing/Marquee";
+import Servicios from "./components/landing/Servicios";
+import Gigante from "./components/landing/Gigante";
+import Portafolio from "./components/landing/Portafolio";
+import Proceso from "./components/landing/Proceso";
+import Precios from "./components/landing/Precios";
+import Preguntas from "./components/landing/Preguntas";
+import Cierre from "./components/landing/Cierre";
+import { IconoWhatsApp } from "./components/landing/Iconos";
+import useEfectosScroll from "./hooks/useEfectosScroll";
+import { wa } from "./data/contenido";
 
-function App() {
+const franja1 = [
+  { t: "XV años" }, { t: "bodas", cursiva: true }, { t: "Cumpleaños" }, { t: "baby shower", cursiva: true },
+  { t: "Bautizos" }, { t: "landing pages", cursiva: true }, { t: "Páginas web" },
+];
+const franja2 = [
+  { t: "Diseño de autor" }, { t: "hecho en Lima", cursiva: true }, { t: "Invitaciones de cine" }, { t: "webs que venden", cursiva: true },
+  { t: "Diseño de autor" }, { t: "hecho en Lima", cursiva: true }, { t: "Invitaciones de cine" }, { t: "webs que venden", cursiva: true },
+];
+
+export default function App() {
+  useEfectosScroll();
   return (
-    <BrowserRouter>
-      <Routes>
-        {/* Rutas públicas */}
-        <Route exact path="/" element={<Home />} />
-        <Route exact path="/about" element={<About />} />
-        <Route exact path="/innovatedesignplans" element={<Planes />} />
-        <Route exact path="/contact" element={<Contacto/>} />
-      </Routes>
-    </BrowserRouter>
+    <>
+      <Nav />
+      <main>
+        <Hero />
+        <Marquee items={franja1} />
+        <Servicios />
+        <Gigante />
+        <Portafolio />
+        <Proceso />
+        <Precios />
+        <Preguntas />
+        <Marquee items={franja2} inversa />
+        <Cierre />
+      </main>
+      <a className="wsp" href={wa("Hola, vengo de tu página web")} target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+        <IconoWhatsApp />
+      </a>
+    </>
   );
 }
-
-export default App;

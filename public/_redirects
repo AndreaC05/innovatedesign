@@ -1,0 +1,4 @@
+# Netlify: las páginas antiguas (ya conocidas por Google) llevan a su sección de la nueva landing.
+/about                 /#servicios    301
+/innovatedesignplans   /#precios      301
+/contact               /#preguntas    301
