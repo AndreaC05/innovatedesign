@@ -64,7 +64,9 @@ export default function Precios() {
           </div>
         ))}
 
-        <p className="precio-nota aviso">Precios desde. Pago: 50% de adelanto y 50% al entregar. Dominio y hosting aparte.</p>
+        <p className="precio-nota aviso">
+          Precios desde. Pago: 50% de adelanto y 50% al entregar.{activa === "webs" && " Dominio y hosting aparte."}
+        </p>
       </div>
     </section>
   );
