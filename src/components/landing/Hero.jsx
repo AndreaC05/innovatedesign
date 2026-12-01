@@ -11,7 +11,7 @@ export default function Hero() {
   return (
     <section className="hero" id="inicio">
       <div className="wrap">
-        <span className="badge rev"><b>NUEVO</b> Invitaciones con escenas creadas con IA</span>
+        <span className="kicker rev">Invitaciones digitales · Páginas web</span>
         <h1 className="rev d1">
           <span className="l">Invitaciones</span>
           <span className="l"><span className="franja"><span className="serif">de cine</span></span> y webs</span>
