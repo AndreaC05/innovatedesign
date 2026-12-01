@@ -4,7 +4,7 @@ import { PASOS } from "../data/contenido";
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 
 // Efectos de la landing: aparición al bajar, celular que gira, quinceañera que sube,
-// portafolio horizontal y chat del proceso. Respeta "reducir movimiento" del sistema.
+// y chat del proceso. Respeta "reducir movimiento" del sistema.
 export default function useEfectosScroll() {
   useEffect(() => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -18,7 +18,6 @@ export default function useEfectosScroll() {
     const $ = (id) => document.getElementById(id);
     const tel = $("telefono"), escena = $("escena"), gig = $("gigante");
     const quince = gig?.querySelector(".quince");
-    const port = $("portafolio"), tren = $("tren"), hprog = $("hprog");
     const pro = $("proceso"), escribe = $("escribe"), chip = $("paso-chip");
     const msgs = [...document.querySelectorAll("#wa-chat .msg")];
     const pasosL = document.querySelectorAll("#pasos-l li");
@@ -42,12 +41,6 @@ export default function useEfectosScroll() {
       if (quince) {
         const g = gig.getBoundingClientRect();
         quince.style.setProperty("--q", clamp((g.top + g.height) / (vh + g.height)).toFixed(3));
-      }
-      if (port && tren && window.innerWidth > 860) {
-        const pr = port.getBoundingClientRect();
-        const h = clamp(-pr.top / (pr.height - vh));
-        tren.style.transform = `translateX(${-h * Math.max(0, tren.scrollWidth - window.innerWidth + 40)}px)`;
-        hprog?.style.setProperty("--h", h.toFixed(3));
       }
       if (pro) {
         const c = pro.getBoundingClientRect();
