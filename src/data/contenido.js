@@ -43,6 +43,21 @@ export const preguntas = [
   { q: "¿La web incluye dominio?", r: "El dominio y el hosting se pagan aparte. Te recomiendo comprar el dominio a tu nombre y yo te ayudo a configurarlo. 🌐" },
 ];
 
+export const invitaciones = [
+  {
+    etiqueta: "Invitación XV · De cine", titulo: "“Isabella”", subtitulo: "noche de gala",
+    texto: "Un salón de palacio, la tiara, el vestido y su nombre en oro. Dale play con sonido.",
+    video: "/assets/video/xv-isabella.mp4", poster: "/assets/img/xv-poster.jpg", alt: "Invitación XV de ejemplo, Isabella",
+    msg: "Hola, quiero una invitación como la de Isabella",
+  },
+  {
+    etiqueta: "Cumpleaños · Animada", titulo: "“Mateo cumple 5”", subtitulo: "fiesta de dinosaurios",
+    texto: "Un huevo que se rompe, un dino que nace y un 5 gigante que hace temblar la pantalla. Dale play con sonido.",
+    video: "/assets/video/cumple-dino.mp4", poster: "/assets/img/cumple-dino-poster.jpg", alt: "Invitación de cumpleaños infantil de ejemplo, dinosaurios",
+    msg: "Hola, quiero una invitación de cumpleaños como la de dinosaurios",
+  },
+];
+
 export const portafolio = [
   { tipo: "web", nombre: "Bellette · Estética", desc: "Reservas de citas y servicios", url: "https://demopaginaestetica.netlify.app", img: "/assets/img/demopaginaestetica.jpg", alt: "Página web de ejemplo para un centro de estética" },
   { tipo: "web", nombre: "Celestia · Zapatos", desc: "Catálogo y colección", url: "https://demopaginazapatos.netlify.app", img: "/assets/img/demopaginazapatos.jpg", alt: "Página web de ejemplo para una tienda de zapatos" },

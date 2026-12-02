@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from "react";
-import { portafolio, wa } from "../../data/contenido";
+import { invitaciones, portafolio, wa } from "../../data/contenido";
 
 // Carrusel 3D: la tarjeta activa al frente y las demás giradas hacia atrás.
 // Se cambia con flechas, puntos, teclado, arrastrando o tocando una tarjeta lateral.
-const items = [{ tipo: "inv" }, ...portafolio];
+const items = [...invitaciones.map((v) => ({ ...v, tipo: "inv" })), ...portafolio];
 
 export default function Portafolio() {
   const [activo, setActivo] = useState(0);
@@ -21,7 +21,7 @@ export default function Portafolio() {
 
   // Pausar el video si la tarjeta de la invitación deja de estar al frente
   useEffect(() => {
-    if (activo !== 0) document.querySelectorAll("#portafolio video").forEach((v) => v.pause());
+    document.querySelectorAll("#portafolio .carta:not(.activa) video").forEach((v) => v.pause());
   }, [activo]);
 
   const movil = ancho <= 860;
@@ -75,14 +75,13 @@ export default function Portafolio() {
               {it.tipo === "inv" ? (
                 <div className="carta-inv">
                   <div className="mini-tel">
-                    <video src="/assets/video/xv-isabella.mp4" poster="/assets/img/xv-poster.jpg" controls playsInline preload="none"
-                      aria-label="Invitación XV de ejemplo, Isabella" />
+                    <video src={it.video} poster={it.poster} controls playsInline preload="none" aria-label={it.alt} />
                   </div>
                   <div className="carta-inv-txt">
-                    <span className="num">Invitación XV</span>
-                    <h4>“Isabella” — <span className="serif">noche de gala</span></h4>
-                    <p>Un salón de palacio, la tiara, el vestido y su nombre en oro. Dale play con sonido.</p>
-                    <a className="btn btn-oro" href={wa("Hola, quiero una invitación como la de Isabella")} target="_blank" rel="noopener" tabIndex={i === activo ? 0 : -1}>
+                    <span className="num">{it.etiqueta}</span>
+                    <h4>{it.titulo} — <span className="serif">{it.subtitulo}</span></h4>
+                    <p>{it.texto}</p>
+                    <a className="btn btn-oro" href={wa(it.msg)} target="_blank" rel="noopener" tabIndex={i === activo ? 0 : -1}>
                       Quiero una así <span className="flecha">→</span>
                     </a>
                   </div>

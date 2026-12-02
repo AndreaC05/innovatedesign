@@ -345,10 +345,10 @@
       .sec { padding: 84px 0; }
       #servicios { padding-top: 48px; padding-bottom: 28px; }
       .portafolio { padding: 64px 0 56px; }
-      .escenario { height: 500px; }
+      .escenario { height: 530px; }
       .carta .pant { height: 210px; }
       .carta .info { padding: 16px; } .carta h4 { font-size: 19px; }
-      .carta-inv { grid-template-columns: 1fr; height: 480px; padding: 18px; gap: 10px; justify-items: center; text-align: center; }
+      .carta-inv { grid-template-columns: 1fr; height: 510px; padding: 18px; gap: 10px; justify-items: center; text-align: center; }
       .mini-tel { height: 236px; }
       .carta-inv-txt h4 { font-size: 24px; margin: 10px 0 6px; }
       .carta-inv-txt p { font-size: 14px; margin-bottom: 12px; }
