@@ -13,12 +13,12 @@ export default function Hero() {
       <div className="wrap">
         <span className="kicker rev">Invitaciones digitales · Páginas web</span>
         <h1 className="rev d1">
-          <span className="l">Invitaciones</span>
-          <span className="l"><span className="franja"><span className="serif">de cine</span></span> y webs</span>
+          <span className="l">Invitaciones</span>{" "}
+          <span className="l"><span className="franja"><span className="serif">de cine</span></span> y webs</span>{" "}
           <span className="l sub serif">con diseño de autor</span>
         </h1>
         <p className="lead rev d2">
-          Para tus XV años, tu boda o tu fiesta, y para que tu negocio se vea profesional en internet. Diseñado a tu medida, desde Lima.
+          Para tus XV años, tu boda o tu fiesta, y diseño web para que tu negocio se vea profesional en internet. Diseñado a tu medida, desde Lima.
         </p>
         <div className="ctas rev d3">
           <a className="btn btn-oro" href={wa("Hola, quiero información")} target="_blank" rel="noopener">

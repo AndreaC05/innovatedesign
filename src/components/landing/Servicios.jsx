@@ -41,7 +41,7 @@ export default function Servicios() {
           <article className="t t-web rev">
             <span className="tag">Para negocios</span>
             <h3 style={{ marginTop: 14 }}>Páginas web y landing pages</h3>
-            <p>Para que te encuentren, te conozcan y te escriban.</p>
+            <p>Diseño web a medida para que te encuentren, te conozcan y te escriban.</p>
             <div className="chips"><span>Restaurantes</span><span>Gimnasios</span><span>Spa y estética</span><span>Tiendas</span></div>
             <div className="laptop"><img src="/assets/img/demopaginaestetica.jpg" alt="Página web de ejemplo para un centro de estética" loading="lazy" /></div>
           </article>

@@ -1,3 +1,6 @@
+# La dirección de Netlify lleva siempre al dominio oficial (evita contenido duplicado en Google).
+https://innovate-design.netlify.app/*  https://innovatedesing.com/:splat  301!
+
 # Netlify: las páginas antiguas (ya conocidas por Google) llevan a su sección de la nueva landing.
 /about                 /#servicios    301
 /innovatedesignplans   /#precios      301
