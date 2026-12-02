@@ -59,6 +59,7 @@ export const invitaciones = [
 ];
 
 export const portafolio = [
+  { tipo: "web", nombre: "Dulce Maña · Pastelería", desc: "Arma tu torta paso a paso y canasta de pedido", url: "https://pasteleria-dulce.netlify.app", img: "/assets/img/demopasteleria.jpg", alt: "Página web de ejemplo para una pastelería" },
   { tipo: "web", nombre: "Bellette · Estética", desc: "Reservas de citas y servicios", url: "https://demopaginaestetica.netlify.app", img: "/assets/img/demopaginaestetica.jpg", alt: "Página web de ejemplo para un centro de estética" },
   { tipo: "web", nombre: "Celestia · Zapatos", desc: "Catálogo y colección", url: "https://demopaginazapatos.netlify.app", img: "/assets/img/demopaginazapatos.jpg", alt: "Página web de ejemplo para una tienda de zapatos" },
   { tipo: "web", nombre: "TitaniumFit · Gimnasio", desc: "Planes, horarios y contacto", url: "https://demopaginagym.netlify.app", img: "/assets/img/demo-gym.jpg", alt: "Página web de ejemplo para un gimnasio" },
