@@ -56,6 +56,12 @@ export const invitaciones = [
     video: "/assets/video/cumple-dino.mp4", poster: "/assets/img/cumple-dino-poster.jpg", alt: "Invitación de cumpleaños infantil de ejemplo, dinosaurios",
     msg: "Hola, quiero una invitación de cumpleaños como la de dinosaurios",
   },
+  {
+    etiqueta: "Boda · De cine", titulo: "“Lucía & Martín”", subtitulo: "atardecer en la hacienda",
+    texto: "Anillos al atardecer, un camino de faroles y la fecha en oro. Un tráiler de cine para anunciar su boda. Dale play con sonido.",
+    video: "/assets/video/trailer-boda.mp4", poster: "/assets/img/trailer-boda-poster.jpg", alt: "Tráiler de invitación de boda de ejemplo, Lucía y Martín",
+    msg: "Hola, quiero una invitación de boda como la de Lucía y Martín",
+  },
 ];
 
 export const portafolio = [
